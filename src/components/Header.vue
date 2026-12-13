@@ -1,0 +1,67 @@
+<template>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li>
+                        <RouterLink to="/">Startsida</RouterLink>
+                    </li>
+                    <li>
+                        <RouterLink to="/series">Serier</RouterLink>
+                    </li>
+                    <li>
+                        <RouterLink to="/info">Information</RouterLink>
+                    </li>
+                </ul>
+            </nav>
+            <h1>Serie-dagboken</h1>
+        </div>
+    </header>
+</template>
+
+<script setup>
+import { RouterLink } from 'vue-router';
+</script>
+
+<style scoped>
+header {
+    background-color: #150050;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    padding: 2% 2% 4% 2%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    width: 33.3333%;
+    text-align: center;
+}
+
+nav ul li a {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    background-color: #FB2576;
+}
+
+nav ul li a.router-link-active {
+
+    text-decoration: underline;
+}
+</style>
