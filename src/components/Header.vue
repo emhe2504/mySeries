@@ -25,7 +25,7 @@ import { RouterLink } from 'vue-router';
 
 <style scoped>
 header {
-    background-color: #150050;
+    background-color: #3F0071;
     padding: 0;
 }
 
