@@ -16,7 +16,7 @@
         </nav>
         <div class="footer-div">
             <p>&#169; Serie-dagboken, 2026</p>
-            <p>Bilder: AI och pexels</p>
+            <p>Bilder: AI, TMBD och pexels</p>
             <p>Skapad av: Emma Heikkinen</p>
         </div>
     </footer>
@@ -28,8 +28,9 @@ import { RouterLink } from 'vue-router';
 
 <style scoped>
 footer {
-    background-color: #150050;
+    background-color: #220606;
     padding: 1%;
+    margin-top: 8em;
 }
 
 footer h3 {
@@ -61,7 +62,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    color: #FB2576;
+    color: #d42a69;
     text-decoration: underline;
 }
 

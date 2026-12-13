@@ -14,7 +14,7 @@
                     </li>
                 </ul>
             </nav>
-            <h1>Serie-dagboken</h1>
+            <h1 class="henny-penny">Serie-dagboken</h1>
         </div>
     </header>
 </template>
@@ -25,13 +25,15 @@ import { RouterLink } from 'vue-router';
 
 <style scoped>
 header {
-    background-color: #3F0071;
+    background-color: #220606;
     padding: 0;
 }
 
 h1 {
+    font-size: 50px;
     text-align: center;
-    padding: 2% 2% 4% 2%;
+    padding: 2% 2% 3% 2%;
+    margin-bottom: 0;
 }
 
 nav ul {
@@ -57,7 +59,7 @@ nav ul li a {
 }
 
 nav ul li a:hover {
-    background-color: #FB2576;
+    background-color: #d42a69;
 }
 
 nav ul li a.router-link-active {
