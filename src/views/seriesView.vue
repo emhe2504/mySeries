@@ -1,5 +1,5 @@
 <template>
-    <h2>Serier</h2>
+    <h2>Dina serier</h2>
     <p v-if="errorMessage">{{ errorMessage }}</p>
     <div class="series-container">
         <SeriesItem v-for="serie in series" :key="serie._id" :serie="serie" />
@@ -28,10 +28,48 @@ const getSeries = async () => {
         const data = await response.json();
         series.value = data;
 
+        for (const serie of series.value) {
+            serie.posterUrl = await getTMDBImage(serie.title);
+        }
+
     } catch (error) {
         console.log("There was an error: " + error);
         errorMessage.value = "Kunde inte hämta serierna. Försök igen senare.";
         series.value = [];
+    }
+}
+
+// TMDB
+const tmdbApiKey = import.meta.env.VITE_TMDB_API_KEY
+
+const getTMDBImage = async (title) => {
+    try {
+        const response = await fetch(
+            `https://api.themoviedb.org/3/search/tv?query=${encodeURIComponent(title)}`,
+            {
+                headers: {
+                    Authorization: `Bearer ${tmdbApiKey}`,
+                    accept: 'application/json'
+                }
+            }
+        )
+
+        if (!response.ok) {
+            throw new Error("Kunde inte hämta bild")
+        }
+
+        const data = await response.json()
+
+        if (data.results.length > 0 && data.results[0].poster_path) {
+            const posterUrl = `https://image.tmdb.org/t/p/w500${data.results[0].poster_path}`
+            return posterUrl;
+        }
+
+        return null;
+
+    } catch (error) {
+        console.error("TMDB-fel:", error)
+        return null;
     }
 }
 </script>

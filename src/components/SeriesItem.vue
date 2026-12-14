@@ -1,8 +1,13 @@
 <template>
     <article>
         <h3 class="henny-penny">{{ serie.title }}</h3>
+
+        <img v-if="serie.posterUrl" :src="serie.posterUrl" :alt="`Affisch för ${serie.title}`">
+        <img v-else src="/images/noPosterImg.jpg" alt="Panda med hörlurar sittande på en tv">
+
         <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
         <p v-else><strong>Har kollat: </strong>Inte än..</p>
+
         <p v-if="serie.rating === 0"><strong>Betyg: </strong> -</p>
         <p v-else-if="serie.rating === 1"><strong>Betyg: </strong>{{ serie.rating }} &#128533;</p>
         <p v-else-if="serie.rating === 2"><strong>Betyg: </strong>{{ serie.rating }} &#128528;</p>
@@ -14,7 +19,7 @@
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
     serie: Object
 })
 </script>
@@ -24,9 +29,15 @@ article {
     width: 250px;
     min-height: 300px;
     border: 1px solid white;
+    border-radius: 5px;
     padding: 2px 10px 10px 10px;
     display: flex;
     flex-direction: column;
+}
+
+article img {
+    border-radius: 5px;
+    margin-bottom: 10px;
 }
 
 article h3 {
@@ -36,13 +47,13 @@ article h3 {
 article button {
     margin-top: auto;
     padding: 5px 0;
-    background-color: rgb(248, 246, 98);
-    border: none;
+    background-color: #360909;
+    border: 1px solid white;
+    color: white;
     border-radius: 5px;
-    font-weight: 600;
 }
 
 article button:hover {
-    background-color: rgb(168, 207, 26);
+    background-color: #220606;
 }
 </style>
