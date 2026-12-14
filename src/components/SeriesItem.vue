@@ -5,16 +5,18 @@
         <img v-if="serie.posterUrl" :src="serie.posterUrl" :alt="`Affisch för ${serie.title}`">
         <img v-else src="/images/noPosterImg.jpg" alt="Panda med hörlurar sittande på en tv">
 
-        <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
-        <p v-else><strong>Har kollat: </strong>Inte än..</p>
+        <div class="article-text">
+            <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
+            <p v-else><strong>Har kollat: </strong>Inte än..</p>
 
-        <p v-if="serie.rating === 0"><strong>Betyg: </strong> -</p>
-        <p v-else-if="serie.rating === 1"><strong>Betyg: </strong>{{ serie.rating }} &#128533;</p>
-        <p v-else-if="serie.rating === 2"><strong>Betyg: </strong>{{ serie.rating }} &#128528;</p>
-        <p v-else-if="serie.rating === 3"><strong>Betyg: </strong>{{ serie.rating }} &#128525;</p>
-        <p v-else><strong>Betyg: </strong>Okänt</p>
-        <p>{{ serie.comment }}</p>
-        <button :id="serie._id">Radera serie</button>
+            <p v-if="serie.rating === 0"><strong>Betyg: </strong> -</p>
+            <p v-else-if="serie.rating === 1"><strong>Betyg: </strong>{{ serie.rating }} &#128533;</p>
+            <p v-else-if="serie.rating === 2"><strong>Betyg: </strong>{{ serie.rating }} &#128528;</p>
+            <p v-else-if="serie.rating === 3"><strong>Betyg: </strong>{{ serie.rating }} &#128525;</p>
+            <p v-else><strong>Betyg: </strong>Okänt</p>
+            <p>{{ serie.comment }}</p>
+        </div>
+        <button @click="$emit('deleteSeries', serie._id)">Radera serie</button>
     </article>
 </template>
 
@@ -22,11 +24,13 @@
 defineProps({
     serie: Object
 })
+
+const emits = defineEmits(["deleteSeries"]);
 </script>
 
 <style>
 article {
-    width: 250px;
+    width: 100%;
     min-height: 300px;
     border: 1px solid white;
     border-radius: 5px;
@@ -40,13 +44,17 @@ article img {
     margin-bottom: 10px;
 }
 
+.article-text {
+    margin-bottom: 2em;
+}
+
 article h3 {
     text-align: center;
 }
 
 article button {
     margin-top: auto;
-    padding: 5px 0;
+    padding: 10px 0;
     background-color: #360909;
     border: 1px solid white;
     color: white;

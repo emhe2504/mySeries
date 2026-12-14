@@ -2,7 +2,7 @@
     <h2>Dina serier</h2>
     <p v-if="errorMessage">{{ errorMessage }}</p>
     <div class="series-container">
-        <SeriesItem v-for="serie in series" :key="serie._id" :serie="serie" />
+        <SeriesItem v-for="serie in series" :key="serie._id" :serie="serie" @delete-series="deleteSeries" />
     </div>
 </template>
 
@@ -72,13 +72,33 @@ const getTMDBImage = async (title) => {
         return null;
     }
 }
+
+const deleteSeries = async (id) => {
+    try {
+        const response = await fetch("/api/series/" + id, {
+            method: "DELETE"
+        });
+
+        if (!response.ok) {
+            throw new Error("Kunde inte radera serie")
+        }
+
+        errorMessage.value = "";
+        console.log("Deleted succesfully");
+        await getSeries();
+
+    } catch (error) {
+        console.error("Raderingsfel:", error)
+        errorMessage.value = "Kunde inte radera serien. Försök igen.";
+    }
+}
 </script>
 
 <style scoped>
 .series-container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
-    justify-content: center;
+    padding: 20px;
 }
 </style>
