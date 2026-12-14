@@ -111,4 +111,12 @@ const deleteSeries = async (id) => {
     font-size: 18px;
     margin-left: 20px;
 }
+
+@media (max-width: 500px) {
+
+    .top-p1,
+    .top-p2 {
+        font-size: 15px;
+    }
+}
 </style>

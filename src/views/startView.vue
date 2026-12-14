@@ -60,11 +60,52 @@ article p {
     width: 56%;
 }
 
+article ul {
+    width: 56%;
+}
+
 .television-img {
     width: 80%;
     height: auto;
     display: block;
     margin: 6% auto 1% auto;
     border-radius: 15px;
+}
+
+@media (max-width: 1200px) {
+    article {
+        width: 80%;
+    }
+
+    article p,
+    article ul {
+        width: 70%;
+    }
+}
+
+@media (max-width: 850px) {
+    article {
+        width: 90%;
+    }
+
+    article p,
+    article ul {
+        width: 85%;
+    }
+}
+
+@media (max-width: 500px) {
+    article {
+        font-size: 14px;
+    }
+
+    article p,
+    article ul {
+        width: 95%;
+    }
+
+    .television-img {
+        width: 90%;
+    }
 }
 </style>

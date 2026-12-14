@@ -64,4 +64,14 @@ article button {
 article button:hover {
     background-color: #220606;
 }
+
+@media (max-width: 700px) {
+    article {
+        font-size: 14px;
+    }
+
+    article h3 {
+        font-size: 20px;
+    }
+}
 </style>

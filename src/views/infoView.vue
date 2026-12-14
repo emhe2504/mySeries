@@ -38,14 +38,47 @@ article h3 {
 
 article p {
     margin-left: 1%;
-    width: 56%;
+    width: 60%;
 }
 
 article ul {
-    width: 56%;
+    width: 60%;
 }
 
 article ul li {
     margin-bottom: 3px;
+}
+
+@media (max-width: 1250px) {
+    article {
+        width: 80%;
+    }
+
+    article p,
+    article ul {
+        width: 70%;
+    }
+}
+
+@media (max-width: 850px) {
+    article {
+        width: 90%;
+    }
+
+    article p,
+    article ul {
+        width: 85%;
+    }
+}
+
+@media (max-width: 500px) {
+    article {
+        font-size: 14px;
+    }
+
+    article p,
+    article ul {
+        width: 95%;
+    }
 }
 </style>

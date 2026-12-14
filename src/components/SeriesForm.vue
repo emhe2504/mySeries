@@ -189,4 +189,54 @@ form button {
 form button:hover {
     background-color: rgb(240, 134, 134);
 }
+
+@media (max-width: 1050px) {
+    .form-div {
+        width: 90%;
+    }
+
+    .form-div ul {
+        width: 75%;
+    }
+}
+
+@media (max-width: 800px) {
+    form {
+        width: 98%;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    label[for="title"],
+    label[for="comment"],
+    input[type="text"],
+    .checkbox-div,
+    textarea,
+    form button,
+    .form-div ul,
+    .form-div p {
+        font-size: 14px;
+    }
+
+    form button {
+        width: 35%;
+    }
+
+    .form-div ul {
+        width: 85%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    form button {
+        width: 50%;
+    }
+
+    .form-div ul {
+        width: 95%;
+    }
+}
 </style>

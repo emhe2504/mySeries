@@ -66,4 +66,28 @@ nav ul li a.router-link-active {
 
     text-decoration: underline;
 }
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    nav ul li a {
+        font-size: 14px;
+    }
+}
 </style>
