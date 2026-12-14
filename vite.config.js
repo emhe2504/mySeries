@@ -1,3 +1,4 @@
+
 import { fileURLToPath, URL } from 'node:url'
 
 import { defineConfig } from 'vite'
@@ -11,6 +12,10 @@ export default defineConfig({
   ],
   server: {
     proxy: {
+      '/api/tmdb': {
+        target: 'http://localhost:3000',
+        changeOrigin: true
+      },
       '/api': {
         target: 'https://lab-2-2-dt193g-hapi.onrender.com',
         changeOrigin: true,
@@ -24,3 +29,4 @@ export default defineConfig({
     },
   },
 })
+

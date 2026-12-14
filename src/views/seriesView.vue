@@ -44,35 +44,21 @@ const getSeries = async () => {
 }
 
 // TMDB
-const tmdbApiKey = import.meta.env.VITE_TMDB_API_KEY
-
 const getTMDBImage = async (title) => {
     try {
         const response = await fetch(
-            `https://api.themoviedb.org/3/search/tv?query=${encodeURIComponent(title)}`,
-            {
-                headers: {
-                    Authorization: `Bearer ${tmdbApiKey}`,
-                    accept: 'application/json'
-                }
-            }
-        )
+            `/api/tmdb/${encodeURIComponent(title)}`
+        );
 
         if (!response.ok) {
-            throw new Error("Kunde inte hämta bild")
+            throw new Error("Kunde inte hämta bild");
         }
 
-        const data = await response.json()
-
-        if (data.results.length > 0 && data.results[0].poster_path) {
-            const posterUrl = `https://image.tmdb.org/t/p/w500${data.results[0].poster_path}`
-            return posterUrl;
-        }
-
-        return null;
+        const data = await response.json();
+        return data.posterUrl;
 
     } catch (error) {
-        console.error("TMDB-fel:", error)
+        console.error("TMDB-fel:", error);
         return null;
     }
 }
