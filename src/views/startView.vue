@@ -21,9 +21,9 @@
         <p>Vad kan du göra med en serie hos Serie-dagboken?</p>
         <ul>
             <li>Ange titel.</li>
-            <li>Ange betyg 1-3 beroende på vad du tyckte om serien. (Du kan ange 0 om du inte sett serien än).</li>
-            <li>Ange en kommentar om serien, vad du tyckte eller varför du önskar se en serie.</li>
             <li>Ange om du sett serien eller inte.</li>
+            <li>Ange betyg 1-3 beroende på vad du tyckte om serien.</li>
+            <li>Ange en kommentar om serien, vad du tyckte eller varför du önskar se en serie.</li>
             <li>Ta bort en serie helt från din dagbok (om du skulle vilja).</li>
         </ul>
         <p>När du registrerar en serie kommer den automatiskt få en bild.</p>
