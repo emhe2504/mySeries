@@ -7,7 +7,7 @@
 
         <div class="article-text">
             <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
-            <p v-else><strong>Har kollat: </strong>Inte än..</p>
+            <p v-else>Ej sett än, måste se!</p>
 
             <p v-if="serie.rating === 0"><strong>Betyg: </strong> -</p>
             <p v-else-if="serie.rating === 1"><strong>Betyg: </strong>{{ serie.rating }} &#128533;</p>

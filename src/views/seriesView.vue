@@ -1,13 +1,17 @@
 <template>
     <h2>Dina serier</h2>
+    <p class="top-p1">Sortering: Bäst serier först.</p>
+    <p class="top-p2">Sist i listan: Serier du ej sett.</p>
     <p v-if="errorMessage">{{ errorMessage }}</p>
     <div class="series-container">
         <SeriesItem v-for="serie in series" :key="serie._id" :serie="serie" @delete-series="deleteSeries" />
     </div>
+    <SeriesForm @refresh-series="getSeries" />
 </template>
 
 <script setup>
 import SeriesItem from '@/components/SeriesItem.vue';
+import SeriesForm from '@/components/SeriesForm.vue';
 import { ref, onMounted } from 'vue';
 
 const series = ref([])
@@ -26,7 +30,7 @@ const getSeries = async () => {
         }
 
         const data = await response.json();
-        series.value = data;
+        series.value = data.sort((a, b) => b.rating - a.rating);
 
         for (const serie of series.value) {
             serie.posterUrl = await getTMDBImage(serie.title);
@@ -84,7 +88,7 @@ const deleteSeries = async (id) => {
         }
 
         errorMessage.value = "";
-        console.log("Deleted succesfully");
+        console.log("Deleted successfully");
         await getSeries();
 
     } catch (error) {
@@ -100,5 +104,11 @@ const deleteSeries = async (id) => {
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 20px;
     padding: 20px;
+}
+
+.top-p1,
+.top-p2 {
+    font-size: 18px;
+    margin-left: 20px;
 }
 </style>
