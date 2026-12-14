@@ -1,38 +1,15 @@
-# vue-project
+# Vue-project – Serie-Dagboken
 
-This template should help get you started developing with Vue 3 in Vite.
+Detta projekt har skapats som lösning på Laboration 3 i kursen DT193G.
 
-## Recommended IDE Setup
+## Alla sidor
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Startsidan:** Presenterarar webbplatsen och beskriver vad Serie-Dagboken är.
 
-## Recommended Browser Setup
+- **Seriesidan:** Hämtar serier från Lab 2-API och visar dem tillsammans med serieaffischer från TMDB-API. Här finns även möjlighet att lägga till och radera serier, vilket uppdaterar Lab 2-API.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **Informationssidan:** Innehåller information om arbetet och mina erfarenheter av att arbeta med Vue.js.
 
-## Customize configuration
+## Länk
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+[Serie-Dagboken – publicerad webbplats](https://myseriesserver.onrender.com)
