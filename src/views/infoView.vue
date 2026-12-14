@@ -16,7 +16,7 @@
                 tycker absolut att det är ett bra frontend-ramverk. Ramverket har många smarta inbyggda funktioner.</li>
         </ul>
         <p>Information: Alla serieaffischer hämtas via TMDB:s API.</p>
-        <p>**Information:** AI användes som stöd vid lösningen för att skydda TMDB-token från att bli synlig vid
+        <p>Information: AI användes som stöd vid lösningen för att skydda TMDB-token från att bli synlig vid
             publicering. Därför används Express och en separat serverfil (`server.js`) för att hantera anropen till TMDB
             på serversidan och vidarebefordra anrop till serie-API:et från tidigare moment.</p>
     </article>
