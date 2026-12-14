@@ -1,0 +1,48 @@
+<template>
+    <article>
+        <h3 class="henny-penny">{{ serie.title }}</h3>
+        <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
+        <p v-else><strong>Har kollat: </strong>Inte än..</p>
+        <p v-if="serie.rating === 0"><strong>Betyg: </strong> -</p>
+        <p v-else-if="serie.rating === 1"><strong>Betyg: </strong>{{ serie.rating }} &#128533;</p>
+        <p v-else-if="serie.rating === 2"><strong>Betyg: </strong>{{ serie.rating }} &#128528;</p>
+        <p v-else-if="serie.rating === 3"><strong>Betyg: </strong>{{ serie.rating }} &#128525;</p>
+        <p v-else><strong>Betyg: </strong>Okänt</p>
+        <p>{{ serie.comment }}</p>
+        <button :id="serie._id">Radera serie</button>
+    </article>
+</template>
+
+<script setup>
+const props = defineProps({
+    serie: Object
+})
+</script>
+
+<style>
+article {
+    width: 250px;
+    min-height: 300px;
+    border: 1px solid white;
+    padding: 2px 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+article h3 {
+    text-align: center;
+}
+
+article button {
+    margin-top: auto;
+    padding: 5px 0;
+    background-color: rgb(248, 246, 98);
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+article button:hover {
+    background-color: rgb(168, 207, 26);
+}
+</style>
