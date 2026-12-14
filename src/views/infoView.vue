@@ -1,3 +1,4 @@
+<!-- Vyn som visas på informationssidan -->
 <template>
     <h2>Information om uppgiften</h2>
 

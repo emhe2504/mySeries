@@ -1,3 +1,4 @@
+<!-- Komponent för serie-formulär -->
 <template>
     <div class="form-div">
         <h3>Lägg till en serie:</h3>
@@ -40,18 +41,22 @@
 </template>
 
 <script setup>
+//Importer
 import { ref } from 'vue';
 
+//Variabler för inputfält
 const title = ref("");
 const haveSeen = ref(false);
 const rating = ref(0);
 const comment = ref("");
 
+//Variabler för meddelanden
 const success = ref("");
 const error = ref("");
 
 const emits = defineEmits(["refreshSeries"]);
 
+//Funktion för att addera serier
 const addSeries = async () => {
 
     success.value = "";
@@ -73,6 +78,7 @@ const addSeries = async () => {
 
     error.value = "";
 
+    //Struktur för serie i API
     const data = {
         title: title.value,
         comment: comment.value,

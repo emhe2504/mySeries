@@ -1,3 +1,4 @@
+<!-- Komponent för varje serie -->
 <template>
     <article>
         <h3 class="henny-penny">{{ serie.title }}</h3>
@@ -5,6 +6,7 @@
         <img v-if="serie.posterUrl" :src="serie.posterUrl" :alt="`Affisch för ${serie.title}`">
         <img v-else src="/images/noPosterImg.jpg" alt="Panda med hörlurar sittande på en tv">
 
+        <!-- Visar olika innehåll beroende på seriens värden -->
         <div class="article-text">
             <p v-if="serie.haveSeen"><strong>Har kollat: </strong>Absolut!</p>
             <p v-else>Ej sett än, måste se!</p>
@@ -21,11 +23,13 @@
 </template>
 
 <script setup>
+//Tar emot information från föräldrakomponent
 defineProps({
     serie: Object
 })
 
-const emits = defineEmits(["deleteSeries"]);
+//Deklarerar händelsen "deleteSeries"
+defineEmits(["deleteSeries"]);
 </script>
 
 <style>

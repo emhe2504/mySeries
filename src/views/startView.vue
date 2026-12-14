@@ -1,3 +1,4 @@
+<!-- Vyn som visas på startsidan -->
 <template>
     <img class="banner" src="/images/serie-dagboken-banner.jpg" alt="Mysigt hemmabiorum med en serie på tv">
     <h2>Välkommen till Serie-Dagboken!</h2>

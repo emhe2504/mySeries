@@ -1,3 +1,4 @@
+<!-- Vyn som visas på seriesidan -->
 <template>
     <h2>Dina serier</h2>
     <p class="top-p1">Sortering: Bäst serier först.</p>
@@ -21,6 +22,7 @@ onMounted(() => {
     getSeries();
 })
 
+//Funktion för att hämta och läsa in serier
 const getSeries = async () => {
     try {
         const response = await fetch("/api/series");
@@ -43,7 +45,7 @@ const getSeries = async () => {
     }
 }
 
-// TMDB
+//Hämtar serieaffischens bildadress via vår Express-server och TMDB
 const getTMDBImage = async (title) => {
     try {
         const response = await fetch(
@@ -63,6 +65,7 @@ const getTMDBImage = async (title) => {
     }
 }
 
+//Funktion för att radera serier
 const deleteSeries = async (id) => {
     try {
         const response = await fetch("/api/series/" + id, {

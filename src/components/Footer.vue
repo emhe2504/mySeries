@@ -1,3 +1,4 @@
+<!-- Footer-komponent -->
 <template>
     <footer>
         <h3>Serie-dagboken</h3>
