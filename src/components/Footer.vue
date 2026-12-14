@@ -16,7 +16,7 @@
         </nav>
         <div class="footer-div">
             <p>&#169; Serie-dagboken, 2026</p>
-            <p>Bilder: AI, TMBD och pexels</p>
+            <p>Bilder: AI, TMBD och Pexels</p>
             <p>Skapad av: Emma Heikkinen</p>
         </div>
     </footer>

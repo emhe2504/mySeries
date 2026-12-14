@@ -4,9 +4,9 @@
 
     <article>
         <h3>Till serieälskaren..</h3>
-        <p>Är du också en plöjare av serier? Då har du kommit rätt. Serie-dagboken ger dig som användare möjlighet att
-            registrera serier du har sett eller önskar att se. Du får ge filmer du sett ett betyg och varje film får en
-            egen bild. Hur härligt? Alla serier samlade, perfekt!</p>
+        <p>Är du också en plöjare av serier? Då har du kommit rätt. Serie-dagboken ger dig som användare möjligheten att
+            registrera serier du har sett eller önskar att se. Du får ge serierna du sett ett betyg och varje serie får
+            en tilldelad bild. Hur härligt? Alla serier samlade, perfekt!</p>
         <p>Har inte något av följande scenarier hänt dig?</p>
         <ul>
             <li>Uttråkad, vad ska jag hitta på..?</li>
@@ -15,8 +15,18 @@
         <p>Ge dem länken till din serie-dagbok!</p>
     </article>
     <article>
-        <h3>Något</h3>
-        <p>Något</p>
+        <h3>Hur fungerar det?</h3>
+        <p>I praktiken är det väldigt lätt.</p>
+        <p>Vad kan du göra med en serie hos Serie-dagboken?</p>
+        <ul>
+            <li>Ange titel.</li>
+            <li>Ange betyg 1-3 beroende på vad du tyckte om serien. (Du kan ange 0 om du inte sett serien än).</li>
+            <li>Ange en kommentar om serien, vad du tyckte eller varför du önskar se en serie.</li>
+            <li>Ange om du sett serien eller inte.</li>
+            <li>Ta bort en serie helt från din dagbok (om du skulle vilja).</li>
+        </ul>
+        <p>När du registrerar en serie kommer den automatiskt få en bild.</p>
+        <p>Serie-dagboken är alltså en plats där serieälskare kan samlas kring serieintresset.</p>
     </article>
     <img class="television-img" src="/images/televisions.jpg" alt="Många uppradade gamla tv-apparater">
 </template>
