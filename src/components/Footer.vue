@@ -83,5 +83,17 @@ nav ul li a:hover {
     footer h3 {
         font-size: 18px;
     }
+
+    nav ul {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: center;
+        gap: 5px;
+        padding: 3% 0 5% 0;
+    }
+
+    nav ul li a {
+        padding: 10px 12px;
+    }
 }
 </style>
